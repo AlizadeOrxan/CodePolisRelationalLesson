@@ -146,13 +146,12 @@ Layihəyə töhfə vermək istəyirsinizsə:
 
 ## 📄 Lisenziya
 
-Bu layihə MIT Lisenziyası altında paylanır. Daha çox detallar üçün [LICENSE](LICENSE) faylına baxın.
 
 ## 👨‍💻 Müəllif
 
 **AlizadeOrxan**
 - 🔗 GitHub: [@AlizadeOrxan](https://github.com/AlizadeOrxan)
-- 📧 E-mail: [E-poçtunuzu buraya əlavə edin]
+- 📧 E-mail: o-alizade@mail.ru
 
 ---
 
